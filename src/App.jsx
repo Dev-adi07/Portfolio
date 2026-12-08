@@ -240,7 +240,7 @@ function App() {
     {/* IDS Web App */}
     <article className="project-card">
       <div className="project-image">
-        <img src="/ids-web-app.png" alt="IDS Web App preview" />
+      <img src={`${import.meta.env.BASE_URL}ids-web-app.png`} alt="IDS Web App preview" />
       </div>
       <div className="project-info">
         <h3>IDS Web App</h3>
