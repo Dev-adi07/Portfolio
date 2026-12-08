@@ -65,7 +65,7 @@ function App() {
 
       <section className="hero" id="home">
         <div className="hero-photo">
-          <img src="/aditya.jpg" alt="Aditya Singh" />
+          <img src={`${import.meta.env.BASE_URL}aditya.jpg`} alt="Aditya Singh" />
         </div>
 
         <div className="hero-content">
@@ -261,7 +261,7 @@ function App() {
     {/* Portfolio */}
     <article className="project-card">
       <div className="project-image">
-        <img src="/aditya.jpg.png" alt="aditya.jpg.png preview" /> 
+       <img src={`${import.meta.env.BASE_URL}aditya.jpg.png`} alt="aditya.jpg.png preview" /> 
       </div>
       <div className="project-info">
         <h3>Portfolio</h3>
@@ -281,8 +281,7 @@ function App() {
     {/* Personal AI Voice Assistant */}
     <article className="project-card">
       <div className="project-image">
-        <img src="/ai-voice-assistant.png" alt="Alexa style AI voice assistant preview" />
-      </div>
+<img src={`${import.meta.env.BASE_URL}ai-voice-assistant.png`} alt="Alexa style AI voice assistant preview" />      </div>
       <div className="project-info">
         <h3>Personal AI Voice Assistant</h3>
         <p>A voice-based personal assistant designed to understand commands and perform useful tasks.</p>
@@ -299,8 +298,7 @@ function App() {
     {/* The Perfect Guess */}
     <article className="project-card">
       <div className="project-image">
-        <img src="/perfect-guess.png" alt="The Perfect Guess preview" />
-      </div>
+     <img src={`${import.meta.env.BASE_URL}perfect-guess.png`} alt="The Perfect Guess preview" /> </div>
       <div className="project-info">
         <h3>The Perfect Guess</h3>
         <p>A Python number guessing game with random numbers and helpful hints.</p>
@@ -317,8 +315,7 @@ function App() {
     {/* Snake Water Gun Game */}
     <article className="project-card">
       <div className="project-image">
-        <img src="/snake-water-gun.png" alt="Snake Water Gun Game preview" />
-      </div>
+<img src={`${import.meta.env.BASE_URL}snake-water-gun.png`} alt="Snake Water Gun Game preview" />      </div>
       <div className="project-info">
         <h3>Snake Water Gun Game</h3>
         <p>A simple interactive Python game where the player competes against the computer.</p>
@@ -336,10 +333,9 @@ function App() {
 
 <article className="project-card">
   <div className="project-image">
-    <img
-      src="/salesforce-developer.png"
+    <img src={`${import.meta.env.BASE_URL}salesforce-developer.png`} alt="Salesforce Developer preview" />
       alt="Salesforce Developer preview"
-    />
+  
   </div>
 
   <div className="project-info">
