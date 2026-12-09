@@ -30,6 +30,8 @@ function SocialIcons() {
 
       <a
         href="mailto:aditya.singh0607@outlook.com"
+        target="_blank"
+        rel="noreferrer"
         aria-label="Outlook Email"
         title="Outlook Email"
       >
@@ -89,7 +91,7 @@ function App() {
           </p>
 
           <div className="hero-buttons">
-            <a href="/resume.pdf" className="btn gold-btn" download>
+          <a href={`${import.meta.env.BASE_URL}ADITYA_CV-DEV.pdf`} className="btn gold-btn" target="_blank" rel="noreferrer">
               Download CV
             </a>
             <a href="#contact" className="btn outline-btn">
